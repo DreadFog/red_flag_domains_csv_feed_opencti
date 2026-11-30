@@ -1,18 +1,6 @@
 domain,stix_pattern,marking_type,marking_value,marking_priority
-biwarden.fr,[domain-name:value = 'biwarden.fr'],TLP,TLP:CLEAR,1
-bull-spins.fr,[domain-name:value = 'bull-spins.fr'],TLP,TLP:CLEAR,1
-bullspins.fr,[domain-name:value = 'bullspins.fr'],TLP,TLP:CLEAR,1
-decl-ants.fr,[domain-name:value = 'decl-ants.fr'],TLP,TLP:CLEAR,1
-finances-public.fr,[domain-name:value = 'finances-public.fr'],TLP,TLP:CLEAR,1
-fr-gameavenue.fr,[domain-name:value = 'fr-gameavenue.fr'],TLP,TLP:CLEAR,1
-sherluck-casino.fr,[domain-name:value = 'sherluck-casino.fr'],TLP,TLP:CLEAR,1
-sherluck-online.fr,[domain-name:value = 'sherluck-online.fr'],TLP,TLP:CLEAR,1
-spinalto-france.fr,[domain-name:value = 'spinalto-france.fr'],TLP,TLP:CLEAR,1
-spinostra-casino.fr,[domain-name:value = 'spinostra-casino.fr'],TLP,TLP:CLEAR,1
-spinostra.fr,[domain-name:value = 'spinostra.fr'],TLP,TLP:CLEAR,1
-spinsky-casino.fr,[domain-name:value = 'spinsky-casino.fr'],TLP,TLP:CLEAR,1
-spinsky-online.fr,[domain-name:value = 'spinsky-online.fr'],TLP,TLP:CLEAR,1
-ticketshellfest.fr,[domain-name:value = 'ticketshellfest.fr'],TLP,TLP:CLEAR,1
-titan-luck-casino.fr,[domain-name:value = 'titan-luck-casino.fr'],TLP,TLP:CLEAR,1
-titanluck-casino.fr,[domain-name:value = 'titanluck-casino.fr'],TLP,TLP:CLEAR,1
-zalandofficiel.fr,[domain-name:value = 'zalandofficiel.fr'],TLP,TLP:CLEAR,1
+google3.fr,[domain-name:value = 'google3.fr'],TLP,TLP:CLEAR,1
+katespade-fr.fr,[domain-name:value = 'katespade-fr.fr'],TLP,TLP:CLEAR,1
+orange-ext.fr,[domain-name:value = 'orange-ext.fr'],TLP,TLP:CLEAR,1
+parfumoinscher.fr,[domain-name:value = 'parfumoinscher.fr'],TLP,TLP:CLEAR,1
+playstationinternational.fr,[domain-name:value = 'playstationinternational.fr'],TLP,TLP:CLEAR,1
