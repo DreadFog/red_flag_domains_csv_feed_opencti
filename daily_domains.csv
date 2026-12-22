@@ -1,9 +1,5 @@
 domain,stix_pattern,marking_type,marking_value,marking_priority
-givenchyfrance.fr,[domain-name:value = 'givenchyfrance.fr'],TLP,TLP:CLEAR,1
-lindtfr.fr,[domain-name:value = 'lindtfr.fr'],TLP,TLP:CLEAR,1
-mondwal-reliye.fr,[domain-name:value = 'mondwal-reliye.fr'],TLP,TLP:CLEAR,1
-mrelayexpress.fr,[domain-name:value = 'mrelayexpress.fr'],TLP,TLP:CLEAR,1
-oakleyfr.fr,[domain-name:value = 'oakleyfr.fr'],TLP,TLP:CLEAR,1
-officiel-gov.fr,[domain-name:value = 'officiel-gov.fr'],TLP,TLP:CLEAR,1
-parfumsdemarques.fr,[domain-name:value = 'parfumsdemarques.fr'],TLP,TLP:CLEAR,1
-serravalleoutlet.fr,[domain-name:value = 'serravalleoutlet.fr'],TLP,TLP:CLEAR,1
+abonnement-status.fr,[domain-name:value = 'abonnement-status.fr'],TLP,TLP:CLEAR,1
+ameli-remb.fr,[domain-name:value = 'ameli-remb.fr'],TLP,TLP:CLEAR,1
+financesgouvunity.fr,[domain-name:value = 'financesgouvunity.fr'],TLP,TLP:CLEAR,1
+super-u-cooperative.fr,[domain-name:value = 'super-u-cooperative.fr'],TLP,TLP:CLEAR,1
