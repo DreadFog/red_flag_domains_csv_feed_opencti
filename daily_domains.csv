@@ -1,10 +1,16 @@
 domain,stix_pattern,marking_type,marking_value,marking_priority
-compteformation-gov.fr,[domain-name:value = 'compteformation-gov.fr'],TLP,TLP:CLEAR,1
-marstekfrance.fr,[domain-name:value = 'marstekfrance.fr'],TLP,TLP:CLEAR,1
-messageriear24.fr,[domain-name:value = 'messageriear24.fr'],TLP,TLP:CLEAR,1
-ponchos-pluie.fr,[domain-name:value = 'ponchos-pluie.fr'],TLP,TLP:CLEAR,1
-pyjamas-homme.fr,[domain-name:value = 'pyjamas-homme.fr'],TLP,TLP:CLEAR,1
-simplysecurepay.fr,[domain-name:value = 'simplysecurepay.fr'],TLP,TLP:CLEAR,1
-stihl-france.fr,[domain-name:value = 'stihl-france.fr'],TLP,TLP:CLEAR,1
-universiteparis-saclay.fr,[domain-name:value = 'universiteparis-saclay.fr'],TLP,TLP:CLEAR,1
-verifdpd.fr,[domain-name:value = 'verifdpd.fr'],TLP,TLP:CLEAR,1
+asprime.fr,[domain-name:value = 'asprime.fr'],TLP,TLP:CLEAR,1
+bottes-homme.fr,[domain-name:value = 'bottes-homme.fr'],TLP,TLP:CLEAR,1
+bottines-fourrees.fr,[domain-name:value = 'bottines-fourrees.fr'],TLP,TLP:CLEAR,1
+commune-de-angerville.fr,[domain-name:value = 'commune-de-angerville.fr'],TLP,TLP:CLEAR,1
+cultura-prive.fr,[domain-name:value = 'cultura-prive.fr'],TLP,TLP:CLEAR,1
+dickiesfr.fr,[domain-name:value = 'dickiesfr.fr'],TLP,TLP:CLEAR,1
+groupe-hospitalier-nord-essonne.fr,[domain-name:value = 'groupe-hospitalier-nord-essonne.fr'],TLP,TLP:CLEAR,1
+lacigognedusacrecoeur.fr,[domain-name:value = 'lacigognedusacrecoeur.fr'],TLP,TLP:CLEAR,1
+lefiagro.fr,[domain-name:value = 'lefiagro.fr'],TLP,TLP:CLEAR,1
+lemodne.fr,[domain-name:value = 'lemodne.fr'],TLP,TLP:CLEAR,1
+lycee-georges-brassens.fr,[domain-name:value = 'lycee-georges-brassens.fr'],TLP,TLP:CLEAR,1
+pull-col-roule.fr,[domain-name:value = 'pull-col-roule.fr'],TLP,TLP:CLEAR,1
+pyjamas-femme.fr,[domain-name:value = 'pyjamas-femme.fr'],TLP,TLP:CLEAR,1
+sandale-compensee.fr,[domain-name:value = 'sandale-compensee.fr'],TLP,TLP:CLEAR,1
+unive-gustave-eiffel.fr,[domain-name:value = 'unive-gustave-eiffel.fr'],TLP,TLP:CLEAR,1
