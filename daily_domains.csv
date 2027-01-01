@@ -1,5 +1,7 @@
 domain,stix_pattern,marking_type,marking_value,marking_priority
-blueairsfrance.fr,[domain-name:value = 'blueairsfrance.fr'],TLP,TLP:CLEAR,1
-bottes-mi-mollet.fr,[domain-name:value = 'bottes-mi-mollet.fr'],TLP,TLP:CLEAR,1
-bottines-compensees.fr,[domain-name:value = 'bottines-compensees.fr'],TLP,TLP:CLEAR,1
-goldenoutlet.fr,[domain-name:value = 'goldenoutlet.fr'],TLP,TLP:CLEAR,1
+extrait-infogreffe.fr,[domain-name:value = 'extrait-infogreffe.fr'],TLP,TLP:CLEAR,1
+hotmail.mq,[domain-name:value = 'hotmail.mq'],TLP,TLP:CLEAR,1
+lapooste.fr,[domain-name:value = 'lapooste.fr'],TLP,TLP:CLEAR,1
+my-peptide.fr,[domain-name:value = 'my-peptide.fr'],TLP,TLP:CLEAR,1
+onlyspinscasino.fr,[domain-name:value = 'onlyspinscasino.fr'],TLP,TLP:CLEAR,1
+reproglivraison.fr,[domain-name:value = 'reproglivraison.fr'],TLP,TLP:CLEAR,1
