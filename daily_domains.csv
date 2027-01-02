@@ -1,7 +1,5 @@
 domain,stix_pattern,marking_type,marking_value,marking_priority
-extrait-infogreffe.fr,[domain-name:value = 'extrait-infogreffe.fr'],TLP,TLP:CLEAR,1
-hotmail.mq,[domain-name:value = 'hotmail.mq'],TLP,TLP:CLEAR,1
-lapooste.fr,[domain-name:value = 'lapooste.fr'],TLP,TLP:CLEAR,1
-my-peptide.fr,[domain-name:value = 'my-peptide.fr'],TLP,TLP:CLEAR,1
-onlyspinscasino.fr,[domain-name:value = 'onlyspinscasino.fr'],TLP,TLP:CLEAR,1
-reproglivraison.fr,[domain-name:value = 'reproglivraison.fr'],TLP,TLP:CLEAR,1
+casineia-casino.fr,[domain-name:value = 'casineia-casino.fr'],TLP,TLP:CLEAR,1
+casino-julius.fr,[domain-name:value = 'casino-julius.fr'],TLP,TLP:CLEAR,1
+casinozers.fr,[domain-name:value = 'casinozers.fr'],TLP,TLP:CLEAR,1
+lcl-administration.fr,[domain-name:value = 'lcl-administration.fr'],TLP,TLP:CLEAR,1
